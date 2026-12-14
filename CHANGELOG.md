@@ -8,6 +8,11 @@ This project follows semantic versioning.
 
 ### Added
 
+- **Plate added** (`docs/drawings/plate.svg`): the site's parts on one page,
+  in the manner of an antique patent drawing, with a numbered key in
+  `docs/drawings/README.md` and a link from `README.md`. The "keep the
+  drawings current" rule joins the agent instruction files (Engineering
+  Constitution 1.57.0, ADR-0008).
 - **Property Manual: kitchen appliance models recorded** from the owner's
   sales order (delivered 2026-07-28): LG LFCS22520S refrigerator, GE
   GRF500PVSS electric range, GE GDT650SYVFS dishwasher and GE JVM3160RFSS

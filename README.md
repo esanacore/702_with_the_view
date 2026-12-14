@@ -11,6 +11,10 @@ listing page (styles and script inline, photos from `site/assets/`) for
 reviewing the site from a clone without a network connection. The live site
 is canonical.
 
+**Drawing:** [`docs/drawings/plate.svg`](docs/drawings/plate.svg) shows the
+site's parts on one page, in the manner of an antique patent drawing; the
+numbered key is in [`docs/drawings/README.md`](docs/drawings/README.md).
+
 The listing website for **702 with the View** — an apartment for rent with an
 all-new GE Appliances kitchen (including a French-door refrigerator whose
 icemaker runs off a filtered cold-water line) and a completely remodeled
